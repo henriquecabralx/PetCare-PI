@@ -1,6 +1,6 @@
 # PetCare – Sistema de Gestão para Pet Shop
 
-![Agenda do dia](docs/ux/02_prototipos_visuais/01_agenda.png)
+[Agenda do dia](docs/ux/02_prototipos_visuais/01_agenda.png)
 
 ## Status do projeto
 
@@ -57,7 +57,7 @@ O PetCare serve para organizar o dia a dia de pet shops de pequeno e médio port
 
 | Nome | Função | GitHub |
 |---|---|---|
-| _Seu Nome_ | Desenvolvedor(a) | [@seu-usuario](https://github.com/seu-usuario) |
+| henriquecabralx | Desenvolvimento do projeto | [@henriquecabralx](https://github.com/henriquecabralx) |
 
 ## Como executar
 
@@ -79,6 +79,22 @@ src/petcare/
 sql/           scripts do banco de dados (estrutura e dados de teste)
 docs/          modelo do banco, diagrama de classes e projeto de interfaces (wireframes, protótipos e guia de estilo)
 ```
+
+## Repositório e versionamento
+
+Repositório: [PetCare-PI](https://github.com/henriquecabralx/PetCare-PI).
+
+As etapas são organizadas em branches próprias, com commits descritivos e integração à `main` por Pull Requests. Após cada merge, a cópia local deve ser atualizada com `git pull --ff-only`.
+
+| Etapa | Branch | Conteúdo |
+|---|---|---|
+| 1 | `etapa-1-modelo-de-classes` | Classes do modelo, UML e protótipo no console |
+| 2 | `etapa-2-usabilidade-ux-ui` | Wireframes, protótipos, guia de estilo e acessibilidade |
+| 3 | `etapa-3-interface-swing` | Interfaces e interações em Java Swing |
+| 4 | `etapa-4-banco-mysql-jdbc` | Persistência MySQL e classes DAO |
+| 5 | `etapa-5-versionamento-readme` | Identificação do desenvolvedor e documentação do versionamento |
+
+As evidências da Etapa 5 são entregues em documento PDF, DOC ou DOCX, acompanhado de uma cópia deste README, conforme o enunciado.
 
 ## Documentação
 
