@@ -268,7 +268,7 @@ public class PainelAgenda extends JPanel implements Tela {
         if (a == null) {
             return;
         }
-        DialogoDetalhes d = new DialogoDetalhes(SwingUtilities.getWindowAncestor(this), a);
+        DialogoDetalhes d = new DialogoDetalhes(SwingUtilities.getWindowAncestor(this), sistema.getAgenda(), a);
         d.setVisible(true);
         if (d.alterou()) {
             atualizar();
@@ -281,7 +281,7 @@ public class PainelAgenda extends JPanel implements Tela {
             return;
         }
         try {
-            a.concluir();
+            sistema.getAgenda().concluir(a);
         } catch (RegraDeNegocioException ex) {
             Dialogos.erro(this, ex.getMessage());
         }
@@ -300,7 +300,7 @@ public class PainelAgenda extends JPanel implements Tela {
             return;
         }
         try {
-            a.cancelar();
+            sistema.getAgenda().cancelar(a);
         } catch (RegraDeNegocioException ex) {
             Dialogos.erro(this, ex.getMessage());
         }

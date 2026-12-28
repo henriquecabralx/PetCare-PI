@@ -12,6 +12,7 @@ import javax.swing.JPanel;
 import petcare.model.Agendamento;
 import petcare.model.RegraDeNegocioException;
 import petcare.model.StatusAgendamento;
+import petcare.service.Agenda;
 
 /**
  * Detalhes de um atendimento, com as ações Concluir e Cancelar quando ainda estiver agendado (RF06).
@@ -20,7 +21,7 @@ public class DialogoDetalhes extends DialogoBase {
 
     private boolean alterou;
 
-    public DialogoDetalhes(Window dono, Agendamento a) {
+    public DialogoDetalhes(Window dono, Agenda agenda, Agendamento a) {
         super(dono, "Detalhes do atendimento", 520, 470);
         corpo.setLayout(new BoxLayout(corpo, BoxLayout.Y_AXIS));
 
@@ -64,11 +65,11 @@ public class DialogoDetalhes extends DialogoBase {
             concluir.setMnemonic(KeyEvent.VK_O);
             cancelar.addActionListener(e -> {
                 if (Dialogos.confirmar(this, "Cancelar atendimento", "Cancelar o atendimento de " + a.getPet().getNome() + "?", "Cancelar atendimento", "Voltar")) {
-                    try { a.cancelar(); alterou = true; dispose(); } catch (RegraDeNegocioException ex) { aviso.erro(ex.getMessage()); }
+                    try { agenda.cancelar(a); alterou = true; dispose(); } catch (RegraDeNegocioException ex) { aviso.erro(ex.getMessage()); }
                 }
             });
             concluir.addActionListener(e -> {
-                try { a.concluir(); alterou = true; dispose(); } catch (RegraDeNegocioException ex) { aviso.erro(ex.getMessage()); }
+                try { agenda.concluir(a); alterou = true; dispose(); } catch (RegraDeNegocioException ex) { aviso.erro(ex.getMessage()); }
             });
             botoes.add(cancelar);
             botoes.add(fechar);
