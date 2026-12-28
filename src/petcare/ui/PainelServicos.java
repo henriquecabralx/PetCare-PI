@@ -149,7 +149,9 @@ public class PainelServicos extends JPanel implements Tela {
                     Formatos.moeda(s.getPreco()), s.getDuracaoMinutos() + " min");
         }
         if (atual != null) {
-            tabela.selecionarLinha(listados.indexOf(atual));
+            int i = listados.indexOf(atual);
+            tabela.selecionarLinha(i);
+            atual = i >= 0 ? listados.get(i) : atual;
         }
         carregando = false;
     }
