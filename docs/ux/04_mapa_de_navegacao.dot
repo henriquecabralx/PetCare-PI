@@ -1,0 +1,14 @@
+digraph G {
+  graph [rankdir=LR, fontname="Arial", nodesep=0.5, ranksep=0.9, pad=0.4, bgcolor="white", label="PetCare – Mapa de navegação e fluxo principal (agendar um atendimento)", labelloc=t, fontsize=18];
+  node [fontname="Arial", fontsize=12, shape=box, style="rounded,filled", fillcolor="#E1F0FA", color="#0B5F73"];
+  edge [fontname="Arial", fontsize=10, color="#0B5F73"];
+  Agenda [label="Agenda do dia\n(tela inicial)", fillcolor="#0B5F73", fontcolor=white];
+  Clientes [label="Clientes e Pets"]; Servicos [label="Catálogo de Serviços"]; Relat [label="Relatório de Faturamento"];
+  Novo [label="Diálogo\nNovo agendamento", shape=box, fillcolor="#FFF1D6", color="#B45309"];
+  Det [label="Detalhes do\natendimento", fillcolor="#FFF1D6", color="#B45309"];
+  Agenda -> Clientes [label="Alt+C"]; Agenda -> Servicos [label="Alt+S"]; Agenda -> Relat [label="Alt+R"];
+  Clientes -> Agenda [label="Alt+A"]; Servicos -> Agenda [label="Alt+A"]; Relat -> Agenda [label="Alt+A"];
+  Agenda -> Novo [label="Ctrl+N"]; Novo -> Agenda [label="Agendar / Esc"];
+  Agenda -> Det [label="Enter"]; Det -> Agenda [label="Concluir / Cancelar"];
+  Clientes -> Novo [style=dashed, label="sem pet?\ncadastrar antes"];
+}
