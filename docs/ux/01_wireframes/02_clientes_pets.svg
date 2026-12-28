@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800" font-family="Segoe UI, Arial, Liberation Sans, sans-serif"><title>Clientes e Pets – wireframe</title><rect x="0" y="0" width="1280" height="800" rx="0" fill="#F2F2F2" stroke="none" stroke-width="1" />
+<rect x="0" y="0" width="1280" height="32" rx="0" fill="#FFFFFF" stroke="#D0D0D0" stroke-width="1" />
+<text x="14" y="21" font-size="13" font-weight="bold" fill="#1A1A1A" text-anchor="start">PetCare – Gestão para Pet Shop</text>
+<text x="1160" y="22" font-size="14" font-weight="normal" fill="#1A1A1A" text-anchor="middle">–</text>
+<text x="1200" y="22" font-size="14" font-weight="normal" fill="#1A1A1A" text-anchor="middle">□</text>
+<text x="1240" y="22" font-size="14" font-weight="normal" fill="#1A1A1A" text-anchor="middle">×</text>
+<rect x="0" y="32" width="1280" height="28" rx="0" fill="#FFFFFF" stroke="#D0D0D0" stroke-width="1" />
+<text x="16" y="51" font-size="13" font-weight="normal" fill="#1A1A1A" text-anchor="start">Arquivo</text>
+<line x1="16" y1="54" x2="23" y2="54" stroke="#1A1A1A" stroke-width="1"/>
+<text x="94" y="51" font-size="13" font-weight="normal" fill="#1A1A1A" text-anchor="start">Editar</text>
+<line x1="94" y1="54" x2="101" y2="54" stroke="#1A1A1A" stroke-width="1"/>
+<text x="172" y="51" font-size="13" font-weight="normal" fill="#1A1A1A" text-anchor="start">Exibir</text>
+<line x1="172" y1="54" x2="179" y2="54" stroke="#1A1A1A" stroke-width="1"/>
+<text x="250" y="51" font-size="13" font-weight="normal" fill="#1A1A1A" text-anchor="start">Ajuda</text>
+<line x1="250" y1="54" x2="257" y2="54" stroke="#1A1A1A" stroke-width="1"/>
+<rect x="0" y="60" width="230" height="712" rx="0" fill="#DADADA" stroke="none" stroke-width="1" />
+<text x="34" y="106" font-size="15" font-weight="normal" fill="#1A1A1A" text-anchor="start">Agenda</text>
+<text x="212" y="106" font-size="11" font-weight="normal" fill="#1A1A1A" text-anchor="end">Alt+A</text>
+<rect x="10" y="134" width="210" height="46" rx="6" fill="#B5B5B5" stroke="none" stroke-width="1" />
+<rect x="10" y="134" width="5" height="46" rx="2" fill="#9A9A9A" stroke="none" stroke-width="1" />
+<text x="34" y="162" font-size="15" font-weight="bold" fill="#1A1A1A" text-anchor="start">Clientes e Pets</text>
+<text x="212" y="162" font-size="11" font-weight="normal" fill="#1A1A1A" text-anchor="end">Alt+C</text>
+<text x="34" y="218" font-size="15" font-weight="normal" fill="#1A1A1A" text-anchor="start">Serviços</text>
+<text x="212" y="218" font-size="11" font-weight="normal" fill="#1A1A1A" text-anchor="end">Alt+S</text>
+<text x="34" y="274" font-size="15" font-weight="normal" fill="#1A1A1A" text-anchor="start">Relatórios</text>
+<text x="212" y="274" font-size="11" font-weight="normal" fill="#1A1A1A" text-anchor="end">Alt+R</text>
+<text x="24" y="744" font-size="12" font-weight="normal" fill="#1A1A1A" text-anchor="start">Usuário: Atendente</text>
+<rect x="0" y="772" width="1280" height="28" rx="0" fill="#FFFFFF" stroke="#D0D0D0" stroke-width="1" />
+<text x="14" y="791" font-size="12" font-weight="normal" fill="#5E5E5E" text-anchor="start">F1 Ajuda   |   Ctrl+N Novo   |   Tab/Shift+Tab navega   |   Esc fecha</text>
+<text x="1266" y="791" font-size="12" font-weight="normal" fill="#5E5E5E" text-anchor="end">Banco de dados: conectado ●</text>
+<text x="254" y="102" font-size="26" font-weight="bold" fill="#1A1A1A" text-anchor="start">Clientes e Pets</text>
+<line x1="254" y1="116" x2="1256" y2="116" stroke="#D0D0D0" stroke-width="2"/>
+<text x="254" y="143" font-size="12" font-weight="bold" fill="#1A1A1A" text-anchor="start">Buscar cliente (nome ou CPF)</text>
+<rect x="254" y="150" width="300" height="36" rx="4" fill="#FFFFFF" stroke="#7A7A7A" stroke-width="1" />
+<text x="264" y="173.0" font-size="14" font-weight="normal" fill="#5E5E5E" text-anchor="start" font-style="italic">Digite para buscar…</text>
+<rect x="566" y="150" width="100" height="38" rx="4" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="2" />
+<text x="616.0" y="174.0" font-size="14" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Buscar</text>
+<rect x="254" y="206" width="412" height="36" rx="4" fill="#4A4A4A" stroke="#4A4A4A" stroke-width="1" />
+<text x="460.0" y="229.0" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">+ Novo cliente (Ctrl+N)</text>
+<rect x="254" y="262" width="412" height="42" rx="0" fill="#DADADA" stroke="none" stroke-width="1" />
+<text x="266" y="288.0" font-size="13" font-weight="bold" fill="#1A1A1A" text-anchor="start">Nome</text>
+<text x="498" y="288.0" font-size="13" font-weight="bold" fill="#1A1A1A" text-anchor="start">CPF</text>
+<rect x="254" y="304" width="412" height="42" rx="0" fill="#E8E8E8" stroke="#D0D0D0" stroke-width="1" />
+<rect x="254" y="304" width="5" height="42" rx="0" fill="#9A9A9A" stroke="none" stroke-width="1" />
+<text x="266" y="330.0" font-size="14" font-weight="normal" fill="#1A1A1A" text-anchor="start">Maria Souza</text>
+<text x="498" y="330.0" font-size="14" font-weight="normal" fill="#1A1A1A" text-anchor="start">123.456.789-00</text>
+<rect x="254" y="346" width="412" height="42" rx="0" fill="#FFFFFF" stroke="#D0D0D0" stroke-width="1" />
+<text x="266" y="372.0" font-size="14" font-weight="normal" fill="#1A1A1A" text-anchor="start">João Pereira</text>
+<text x="498" y="372.0" font-size="14" font-weight="normal" fill="#1A1A1A" text-anchor="start">987.654.321-00</text>
+<rect x="254" y="388" width="412" height="42" rx="0" fill="#FFFFFF" stroke="#D0D0D0" stroke-width="1" />
+<text x="266" y="414.0" font-size="14" font-weight="normal" fill="#1A1A1A" text-anchor="start">Ana Lima</text>
+<text x="498" y="414.0" font-size="14" font-weight="normal" fill="#1A1A1A" text-anchor="start">111.222.333-44</text>
+<rect x="254" y="430" width="412" height="42" rx="0" fill="#FFFFFF" stroke="#D0D0D0" stroke-width="1" />
+<text x="266" y="456.0" font-size="14" font-weight="normal" fill="#1A1A1A" text-anchor="start">Carlos Dias</text>
+<text x="498" y="456.0" font-size="14" font-weight="normal" fill="#1A1A1A" text-anchor="start">555.666.777-88</text>
+<rect x="254" y="472" width="412" height="42" rx="0" fill="#FFFFFF" stroke="#D0D0D0" stroke-width="1" />
+<text x="266" y="498.0" font-size="14" font-weight="normal" fill="#1A1A1A" text-anchor="start">Paula Nunes</text>
+<text x="498" y="498.0" font-size="14" font-weight="normal" fill="#1A1A1A" text-anchor="start">222.333.444-55</text>
+<rect x="690" y="150" width="566" height="576" rx="8" fill="#FFFFFF" stroke="#D0D0D0" stroke-width="1" />
+<text x="710" y="182" font-size="16" font-weight="bold" fill="#1A1A1A" text-anchor="start">Dados do cliente</text>
+<text x="710" y="211" font-size="12" font-weight="bold" fill="#1A1A1A" text-anchor="start">Nome completo *</text>
+<rect x="710" y="218" width="270" height="36" rx="4" fill="#FFFFFF" stroke="#7A7A7A" stroke-width="1" />
+<text x="720" y="241.0" font-size="14" font-weight="normal" fill="#1A1A1A" text-anchor="start">Maria Souza</text>
+<text x="998" y="211" font-size="12" font-weight="bold" fill="#1A1A1A" text-anchor="start">CPF *</text>
+<rect x="998" y="218" width="238" height="36" rx="4" fill="#FFFFFF" stroke="#7A7A7A" stroke-width="1" />
+<text x="1008" y="241.0" font-size="14" font-weight="normal" fill="#1A1A1A" text-anchor="start">123.456.789-00</text>
+<text x="710" y="279" font-size="12" font-weight="bold" fill="#1A1A1A" text-anchor="start">Telefone</text>
+<rect x="710" y="286" width="270" height="36" rx="4" fill="#FFFFFF" stroke="#7A7A7A" stroke-width="1" />
+<text x="720" y="309.0" font-size="14" font-weight="normal" fill="#1A1A1A" text-anchor="start">(81) 99999-1111</text>
+<text x="998" y="279" font-size="12" font-weight="bold" fill="#1A1A1A" text-anchor="start">E-mail</text>
+<rect x="998" y="286" width="238" height="36" rx="4" fill="#FFFFFF" stroke="#7A7A7A" stroke-width="1" />
+<text x="1008" y="309.0" font-size="14" font-weight="normal" fill="#1A1A1A" text-anchor="start">maria@email.com</text>
+<text x="710" y="362" font-size="16" font-weight="bold" fill="#1A1A1A" text-anchor="start">Pets do cliente</text>
+<rect x="1086" y="340" width="150" height="34" rx="4" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="2" />
+<text x="1161.0" y="362.0" font-size="14" font-weight="bold" fill="#1A1A1A" text-anchor="middle">+ Adicionar pet</text>
+<rect x="710" y="380" width="526" height="38" rx="0" fill="#DADADA" stroke="none" stroke-width="1" />
+<text x="722" y="404.0" font-size="13" font-weight="bold" fill="#1A1A1A" text-anchor="start">Nome</text>
+<text x="842" y="404.0" font-size="13" font-weight="bold" fill="#1A1A1A" text-anchor="start">Espécie</text>
+<text x="952" y="404.0" font-size="13" font-weight="bold" fill="#1A1A1A" text-anchor="start">Raça</text>
+<text x="1122" y="404.0" font-size="13" font-weight="bold" fill="#1A1A1A" text-anchor="start">Nascimento</text>
+<rect x="710" y="418" width="526" height="38" rx="0" fill="#E8E8E8" stroke="#D0D0D0" stroke-width="1" />
+<rect x="710" y="418" width="5" height="38" rx="0" fill="#9A9A9A" stroke="none" stroke-width="1" />
+<text x="722" y="442.0" font-size="14" font-weight="normal" fill="#1A1A1A" text-anchor="start">Thor</text>
+<text x="842" y="442.0" font-size="14" font-weight="normal" fill="#1A1A1A" text-anchor="start">Cachorro</text>
+<text x="952" y="442.0" font-size="14" font-weight="normal" fill="#1A1A1A" text-anchor="start">Golden Retriever</text>
+<text x="1122" y="442.0" font-size="14" font-weight="normal" fill="#1A1A1A" text-anchor="start">10/03/2021</text>
+<rect x="710" y="456" width="526" height="38" rx="0" fill="#FFFFFF" stroke="#D0D0D0" stroke-width="1" />
+<text x="722" y="480.0" font-size="14" font-weight="normal" fill="#1A1A1A" text-anchor="start">Mimi</text>
+<text x="842" y="480.0" font-size="14" font-weight="normal" fill="#1A1A1A" text-anchor="start">Gato</text>
+<text x="952" y="480.0" font-size="14" font-weight="normal" fill="#1A1A1A" text-anchor="start">Siamês</text>
+<text x="1122" y="480.0" font-size="14" font-weight="normal" fill="#1A1A1A" text-anchor="start">05/07/2022</text>
+<rect x="710" y="668" width="110" height="38" rx="4" fill="#4A4A4A" stroke="#4A4A4A" stroke-width="1" />
+<text x="765.0" y="692.0" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Salvar</text>
+<rect x="832" y="668" width="110" height="38" rx="4" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="2" />
+<text x="887.0" y="692.0" font-size="14" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Cancelar</text>
+<rect x="1106" y="668" width="130" height="38" rx="4" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2" />
+<text x="1171.0" y="692.0" font-size="14" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Excluir</text>
+<text x="710" y="650" font-size="12" font-weight="normal" fill="#5E5E5E" text-anchor="start">* campos obrigatórios</text></svg>
