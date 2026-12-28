@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800" font-family="Segoe UI, Arial, Liberation Sans, sans-serif"><title>Novo agendamento (diálogo) – wireframe</title><rect x="0" y="0" width="1280" height="800" rx="0" fill="#F2F2F2" stroke="none" stroke-width="1" />
+<rect x="0" y="0" width="1280" height="32" rx="0" fill="#FFFFFF" stroke="#D0D0D0" stroke-width="1" />
+<text x="14" y="21" font-size="13" font-weight="bold" fill="#1A1A1A" text-anchor="start">PetCare – Gestão para Pet Shop</text>
+<text x="1160" y="22" font-size="14" font-weight="normal" fill="#1A1A1A" text-anchor="middle">–</text>
+<text x="1200" y="22" font-size="14" font-weight="normal" fill="#1A1A1A" text-anchor="middle">□</text>
+<text x="1240" y="22" font-size="14" font-weight="normal" fill="#1A1A1A" text-anchor="middle">×</text>
+<rect x="0" y="32" width="1280" height="28" rx="0" fill="#FFFFFF" stroke="#D0D0D0" stroke-width="1" />
+<text x="16" y="51" font-size="13" font-weight="normal" fill="#1A1A1A" text-anchor="start">Arquivo</text>
+<line x1="16" y1="54" x2="23" y2="54" stroke="#1A1A1A" stroke-width="1"/>
+<text x="94" y="51" font-size="13" font-weight="normal" fill="#1A1A1A" text-anchor="start">Editar</text>
+<line x1="94" y1="54" x2="101" y2="54" stroke="#1A1A1A" stroke-width="1"/>
+<text x="172" y="51" font-size="13" font-weight="normal" fill="#1A1A1A" text-anchor="start">Exibir</text>
+<line x1="172" y1="54" x2="179" y2="54" stroke="#1A1A1A" stroke-width="1"/>
+<text x="250" y="51" font-size="13" font-weight="normal" fill="#1A1A1A" text-anchor="start">Ajuda</text>
+<line x1="250" y1="54" x2="257" y2="54" stroke="#1A1A1A" stroke-width="1"/>
+<rect x="0" y="60" width="230" height="712" rx="0" fill="#DADADA" stroke="none" stroke-width="1" />
+<rect x="10" y="78" width="210" height="46" rx="6" fill="#B5B5B5" stroke="none" stroke-width="1" />
+<rect x="10" y="78" width="5" height="46" rx="2" fill="#9A9A9A" stroke="none" stroke-width="1" />
+<text x="34" y="106" font-size="15" font-weight="bold" fill="#1A1A1A" text-anchor="start">Agenda</text>
+<text x="212" y="106" font-size="11" font-weight="normal" fill="#1A1A1A" text-anchor="end">Alt+A</text>
+<text x="34" y="162" font-size="15" font-weight="normal" fill="#1A1A1A" text-anchor="start">Clientes e Pets</text>
+<text x="212" y="162" font-size="11" font-weight="normal" fill="#1A1A1A" text-anchor="end">Alt+C</text>
+<text x="34" y="218" font-size="15" font-weight="normal" fill="#1A1A1A" text-anchor="start">Serviços</text>
+<text x="212" y="218" font-size="11" font-weight="normal" fill="#1A1A1A" text-anchor="end">Alt+S</text>
+<text x="34" y="274" font-size="15" font-weight="normal" fill="#1A1A1A" text-anchor="start">Relatórios</text>
+<text x="212" y="274" font-size="11" font-weight="normal" fill="#1A1A1A" text-anchor="end">Alt+R</text>
+<text x="24" y="744" font-size="12" font-weight="normal" fill="#1A1A1A" text-anchor="start">Usuário: Atendente</text>
+<rect x="0" y="772" width="1280" height="28" rx="0" fill="#FFFFFF" stroke="#D0D0D0" stroke-width="1" />
+<text x="14" y="791" font-size="12" font-weight="normal" fill="#5E5E5E" text-anchor="start">F1 Ajuda   |   Ctrl+N Novo   |   Tab/Shift+Tab navega   |   Esc fecha</text>
+<text x="1266" y="791" font-size="12" font-weight="normal" fill="#5E5E5E" text-anchor="end">Banco de dados: conectado ●</text>
+<text x="254" y="102" font-size="26" font-weight="bold" fill="#1A1A1A" text-anchor="start">Agenda do dia</text>
+<line x1="254" y1="116" x2="1256" y2="116" stroke="#D0D0D0" stroke-width="2"/>
+<rect x="254" y="134" width="36" height="38" rx="4" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="2" />
+<text x="272.0" y="158.0" font-size="14" font-weight="bold" fill="#1A1A1A" text-anchor="middle">◀</text>
+<rect x="296" y="134" width="190" height="38" rx="4" fill="#FFFFFF" stroke="#7A7A7A" stroke-width="1" />
+<text x="391" y="158" font-size="14" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Sex, 11/12/2026</text>
+<rect x="492" y="134" width="36" height="38" rx="4" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="2" />
+<text x="510.0" y="158.0" font-size="14" font-weight="bold" fill="#1A1A1A" text-anchor="middle">▶</text>
+<rect x="536" y="134" width="80" height="38" rx="4" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="2" />
+<text x="576.0" y="158.0" font-size="14" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Hoje</text>
+<rect x="1026" y="134" width="230" height="38" rx="4" fill="#4A4A4A" stroke="#4A4A4A" stroke-width="1" />
+<text x="1141.0" y="158.0" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">+ Novo agendamento (Ctrl+N)</text>
+<rect x="254" y="192" width="236" height="78" rx="8" fill="#FFFFFF" stroke="#D0D0D0" stroke-width="1" />
+<text x="270" y="218" font-size="13" font-weight="normal" fill="#5E5E5E" text-anchor="start">Agendados</text>
+<text x="270" y="252" font-size="24" font-weight="bold" fill="#1A1A1A" text-anchor="start">3</text>
+<rect x="506" y="192" width="236" height="78" rx="8" fill="#FFFFFF" stroke="#D0D0D0" stroke-width="1" />
+<text x="522" y="218" font-size="13" font-weight="normal" fill="#5E5E5E" text-anchor="start">Concluídos</text>
+<text x="522" y="252" font-size="24" font-weight="bold" fill="#1A1A1A" text-anchor="start">1</text>
+<rect x="758" y="192" width="236" height="78" rx="8" fill="#FFFFFF" stroke="#D0D0D0" stroke-width="1" />
+<text x="774" y="218" font-size="13" font-weight="normal" fill="#5E5E5E" text-anchor="start">Cancelados</text>
+<text x="774" y="252" font-size="24" font-weight="bold" fill="#1A1A1A" text-anchor="start">1</text>
+<rect x="1010" y="192" width="236" height="78" rx="8" fill="#FFFFFF" stroke="#D0D0D0" stroke-width="1" />
+<text x="1026" y="218" font-size="13" font-weight="normal" fill="#5E5E5E" text-anchor="start">Faturamento do dia</text>
+<text x="1026" y="252" font-size="24" font-weight="bold" fill="#1A1A1A" text-anchor="start">R$ 90,00</text>
+<rect x="254" y="292" width="996" height="42" rx="0" fill="#DADADA" stroke="none" stroke-width="1" />
+<text x="266" y="318.0" font-size="13" font-weight="bold" fill="#1A1A1A" text-anchor="start">Hora</text>
+<text x="356" y="318.0" font-size="13" font-weight="bold" fill="#1A1A1A" text-anchor="start">Pet</text>
+<text x="506" y="318.0" font-size="13" font-weight="bold" fill="#1A1A1A" text-anchor="start">Tutor</text>
+<text x="696" y="318.0" font-size="13" font-weight="bold" fill="#1A1A1A" text-anchor="start">Serviço</text>
+<text x="846" y="318.0" font-size="13" font-weight="bold" fill="#1A1A1A" text-anchor="start">Valor</text>
+<text x="946" y="318.0" font-size="13" font-weight="bold" fill="#1A1A1A" text-anchor="start">Situação</text>
+<text x="1086" y="318.0" font-size="13" font-weight="bold" fill="#1A1A1A" text-anchor="start">Ações</text>
+<rect x="254" y="334" width="996" height="42" rx="0" fill="#FFFFFF" stroke="#D0D0D0" stroke-width="1" />
+<text x="266" y="360.0" font-size="14" font-weight="normal" fill="#1A1A1A" text-anchor="start">09:00</text>
+<text x="356" y="360.0" font-size="14" font-weight="normal" fill="#1A1A1A" text-anchor="start">Thor</text>
+<text x="506" y="360.0" font-size="14" font-weight="normal" fill="#1A1A1A" text-anchor="start">Maria Souza</text>
+<text x="696" y="360.0" font-size="14" font-weight="normal" fill="#1A1A1A" text-anchor="start">Banho</text>
+<text x="846" y="360.0" font-size="14" font-weight="normal" fill="#1A1A1A" text-anchor="start">R$ 50,00</text>
+<rect x="944" y="343" width="108" height="24" rx="12" fill="#E4E4E4" stroke="#1A1A1A" stroke-width="1" />
+<polyline points="955,355 959,359 965,351" fill="none" stroke="#1A1A1A" stroke-width="2.2" stroke-linecap="round"/>
+<text x="974" y="360" font-size="12" font-weight="bold" fill="#1A1A1A" text-anchor="start">Concluído</text>
+<text x="1086" y="360.0" font-size="13" font-weight="bold" fill="#1A1A1A" text-anchor="start">Detalhes</text>
+<line x1="1086" y1="364.0" x2="1143.6" y2="364.0" stroke="#1A1A1A" stroke-width="1"/>
+<rect x="254" y="376" width="996" height="42" rx="0" fill="#FFFFFF" stroke="#D0D0D0" stroke-width="1" />
+<text x="266" y="402.0" font-size="14" font-weight="normal" fill="#1A1A1A" text-anchor="start">10:00</text>
+<text x="356" y="402.0" font-size="14" font-weight="normal" fill="#1A1A1A" text-anchor="start">Mimi</text>
+<text x="506" y="402.0" font-size="14" font-weight="normal" fill="#1A1A1A" text-anchor="start">Maria Souza</text>
+<text x="696" y="402.0" font-size="14" font-weight="normal" fill="#1A1A1A" text-anchor="start">Tosa</text>
+<text x="846" y="402.0" font-size="14" font-weight="normal" fill="#1A1A1A" text-anchor="start">R$ 40,00</text>
+<rect x="944" y="385" width="108" height="24" rx="12" fill="#E4E4E4" stroke="#1A1A1A" stroke-width="1" />
+<path d="M956,393 L964,401 M964,393 L956,401" stroke="#1A1A1A" stroke-width="2.2" stroke-linecap="round"/>
+<text x="974" y="402" font-size="12" font-weight="bold" fill="#1A1A1A" text-anchor="start">Cancelado</text>
+<text x="1086" y="402.0" font-size="13" font-weight="bold" fill="#1A1A1A" text-anchor="start">Detalhes</text>
+<line x1="1086" y1="406.0" x2="1143.6" y2="406.0" stroke="#1A1A1A" stroke-width="1"/>
+<rect x="254" y="418" width="996" height="42" rx="0" fill="#E8E8E8" stroke="#D0D0D0" stroke-width="1" />
+<rect x="254" y="418" width="5" height="42" rx="0" fill="#9A9A9A" stroke="none" stroke-width="1" />
+<text x="266" y="444.0" font-size="14" font-weight="normal" fill="#1A1A1A" text-anchor="start">11:30</text>
+<text x="356" y="444.0" font-size="14" font-weight="normal" fill="#1A1A1A" text-anchor="start">Bidu</text>
+<text x="506" y="444.0" font-size="14" font-weight="normal" fill="#1A1A1A" text-anchor="start">João Pereira</text>
+<text x="696" y="444.0" font-size="14" font-weight="normal" fill="#1A1A1A" text-anchor="start">Banho</text>
+<text x="846" y="444.0" font-size="14" font-weight="normal" fill="#1A1A1A" text-anchor="start">R$ 50,00</text>
+<rect x="944" y="427" width="108" height="24" rx="12" fill="#E4E4E4" stroke="#1A1A1A" stroke-width="1" />
+<circle cx="960" cy="439" r="6" fill="none" stroke="#1A1A1A" stroke-width="1.8"/><polyline points="960,436 960,439 963,441" fill="none" stroke="#1A1A1A" stroke-width="1.6"/>
+<text x="974" y="444" font-size="12" font-weight="bold" fill="#1A1A1A" text-anchor="start">Agendado</text>
+<text x="1086" y="444.0" font-size="13" font-weight="bold" fill="#1A1A1A" text-anchor="start">Concluir | Cancelar</text>
+<line x1="1086" y1="448.0" x2="1222.8" y2="448.0" stroke="#1A1A1A" stroke-width="1"/>
+<rect x="254" y="460" width="996" height="42" rx="0" fill="#FFFFFF" stroke="#D0D0D0" stroke-width="1" />
+<text x="266" y="486.0" font-size="14" font-weight="normal" fill="#1A1A1A" text-anchor="start">14:00</text>
+<text x="356" y="486.0" font-size="14" font-weight="normal" fill="#1A1A1A" text-anchor="start">Luna</text>
+<text x="506" y="486.0" font-size="14" font-weight="normal" fill="#1A1A1A" text-anchor="start">Ana Lima</text>
+<text x="696" y="486.0" font-size="14" font-weight="normal" fill="#1A1A1A" text-anchor="start">Tosa</text>
+<text x="846" y="486.0" font-size="14" font-weight="normal" fill="#1A1A1A" text-anchor="start">R$ 40,00</text>
+<rect x="944" y="469" width="108" height="24" rx="12" fill="#E4E4E4" stroke="#1A1A1A" stroke-width="1" />
+<circle cx="960" cy="481" r="6" fill="none" stroke="#1A1A1A" stroke-width="1.8"/><polyline points="960,478 960,481 963,483" fill="none" stroke="#1A1A1A" stroke-width="1.6"/>
+<text x="974" y="486" font-size="12" font-weight="bold" fill="#1A1A1A" text-anchor="start">Agendado</text>
+<text x="1086" y="486.0" font-size="13" font-weight="bold" fill="#1A1A1A" text-anchor="start">Concluir | Cancelar</text>
+<line x1="1086" y1="490.0" x2="1222.8" y2="490.0" stroke="#1A1A1A" stroke-width="1"/>
+<rect x="254" y="502" width="996" height="42" rx="0" fill="#FFFFFF" stroke="#D0D0D0" stroke-width="1" />
+<text x="266" y="528.0" font-size="14" font-weight="normal" fill="#1A1A1A" text-anchor="start">15:30</text>
+<text x="356" y="528.0" font-size="14" font-weight="normal" fill="#1A1A1A" text-anchor="start">Rex</text>
+<text x="506" y="528.0" font-size="14" font-weight="normal" fill="#1A1A1A" text-anchor="start">Carlos Dias</text>
+<text x="696" y="528.0" font-size="14" font-weight="normal" fill="#1A1A1A" text-anchor="start">Banho</text>
+<text x="846" y="528.0" font-size="14" font-weight="normal" fill="#1A1A1A" text-anchor="start">R$ 50,00</text>
+<rect x="944" y="511" width="108" height="24" rx="12" fill="#E4E4E4" stroke="#1A1A1A" stroke-width="1" />
+<circle cx="960" cy="523" r="6" fill="none" stroke="#1A1A1A" stroke-width="1.8"/><polyline points="960,520 960,523 963,525" fill="none" stroke="#1A1A1A" stroke-width="1.6"/>
+<text x="974" y="528" font-size="12" font-weight="bold" fill="#1A1A1A" text-anchor="start">Agendado</text>
+<text x="1086" y="528.0" font-size="13" font-weight="bold" fill="#1A1A1A" text-anchor="start">Concluir | Cancelar</text>
+<line x1="1086" y1="532.0" x2="1222.8" y2="532.0" stroke="#1A1A1A" stroke-width="1"/>
+<text x="254" y="640" font-size="13" font-weight="normal" fill="#5E5E5E" text-anchor="start" font-style="italic">Dica: selecione uma linha e use Enter para abrir os detalhes do atendimento.</text>
+<rect x="0" y="0" width="1280" height="800" rx="0" fill="#000000" stroke="none" stroke-width="1" fill-opacity="0.45"/>
+<rect x="380" y="130" width="520" height="560" rx="10" fill="#FFFFFF" stroke="#7A7A7A" stroke-width="2" />
+<rect x="380" y="130" width="520" height="52" rx="10" fill="#4A4A4A" stroke="none" stroke-width="1" />
+<rect x="380" y="160" width="520" height="22" rx="0" fill="#4A4A4A" stroke="none" stroke-width="1" />
+<text x="402" y="163" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="start">Novo agendamento</text>
+<text x="878" y="163" font-size="22" font-weight="bold" fill="#FFFFFF" text-anchor="end">×</text>
+<text x="404" y="215" font-size="12" font-weight="bold" fill="#1A1A1A" text-anchor="start">Cliente *</text>
+<rect x="404" y="222" width="472" height="36" rx="4" fill="#FFFFFF" stroke="#7A7A7A" stroke-width="1" />
+<text x="414" y="245.0" font-size="14" font-weight="normal" fill="#1A1A1A" text-anchor="start">Maria Souza</text>
+<polygon points="850,237.0 862,237.0 856,244.0" fill="#1A1A1A"/>
+<text x="404" y="283" font-size="12" font-weight="bold" fill="#1A1A1A" text-anchor="start">Pet *</text>
+<rect x="404" y="290" width="472" height="36" rx="4" fill="#FFFFFF" stroke="#7A7A7A" stroke-width="1" />
+<text x="414" y="313.0" font-size="14" font-weight="normal" fill="#1A1A1A" text-anchor="start">Thor (Cachorro, Golden Retriever)</text>
+<polygon points="850,305.0 862,305.0 856,312.0" fill="#1A1A1A"/>
+<text x="404" y="351" font-size="12" font-weight="bold" fill="#1A1A1A" text-anchor="start">Serviço *</text>
+<rect x="404" y="358" width="472" height="36" rx="4" fill="#FFFFFF" stroke="#7A7A7A" stroke-width="1" />
+<text x="414" y="381.0" font-size="14" font-weight="normal" fill="#1A1A1A" text-anchor="start">Banho – 60 min</text>
+<polygon points="850,373.0 862,373.0 856,380.0" fill="#1A1A1A"/>
+<text x="404" y="419" font-size="12" font-weight="bold" fill="#1A1A1A" text-anchor="start">Data *</text>
+<rect x="404" y="426" width="220" height="36" rx="4" fill="#FFFFFF" stroke="#7A7A7A" stroke-width="1" />
+<rect x="401" y="423" width="226" height="42" rx="6" fill="none" stroke="#1A1A1A" stroke-width="3" />
+<text x="414" y="449.0" font-size="14" font-weight="normal" fill="#1A1A1A" text-anchor="start">11/12/2026</text>
+<text x="642" y="419" font-size="12" font-weight="bold" fill="#1A1A1A" text-anchor="start">Hora *</text>
+<rect x="642" y="426" width="234" height="36" rx="4" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2" />
+<text x="652" y="449.0" font-size="14" font-weight="normal" fill="#1A1A1A" text-anchor="start">09:00</text>
+<rect x="404" y="480" width="472" height="40" rx="6" fill="#E4E4E4" stroke="#1A1A1A" stroke-width="1.5" />
+<text x="418" y="505" font-size="13" font-weight="bold" fill="#1A1A1A" text-anchor="start">× Já existe um agendamento ativo neste horário. Escolha outra hora.</text>
+<text x="404" y="551" font-size="12" font-weight="bold" fill="#1A1A1A" text-anchor="start">Valor (R$)</text>
+<rect x="404" y="558" width="220" height="36" rx="4" fill="#F2F2F2" stroke="#7A7A7A" stroke-width="1" />
+<text x="414" y="581.0" font-size="14" font-weight="normal" fill="#1A1A1A" text-anchor="start">50,00</text>
+<text x="642" y="582" font-size="12" font-weight="normal" fill="#5E5E5E" text-anchor="start" font-style="italic">Valor definido pelo serviço</text>
+<rect x="614" y="618" width="130" height="38" rx="4" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="2" />
+<text x="679.0" y="642.0" font-size="14" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Cancelar</text>
+<rect x="756" y="618" width="120" height="38" rx="4" fill="#4A4A4A" stroke="#4A4A4A" stroke-width="1" />
+<text x="816.0" y="642.0" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Agendar</text></svg>
