@@ -26,6 +26,16 @@ public class Agendamento {
         this.status = StatusAgendamento.AGENDADO;
     }
 
+    /** Reconstrói um agendamento já gravado no banco (preço e situação vêm do registro). */
+    public Agendamento(int id, Pet pet, Servico servico, LocalDateTime dataHora, double valorCobrado, StatusAgendamento status) {
+        this.id = id;
+        this.pet = pet;
+        this.servico = servico;
+        this.dataHora = dataHora;
+        this.valorCobrado = valorCobrado;
+        this.status = status;
+    }
+
     /** Conclui o atendimento (RN04). */
     public void concluir() {
         exigirAgendado();
@@ -57,5 +67,22 @@ public class Agendamento {
     public String toString() {
         return String.format("#%d | %s | %s | %s | R$ %.2f | %s",
                 id, dataHora.format(FORMATO), pet.getNome(), servico.getNome(), valorCobrado, status);
+    }
+
+    /** Dois objetos já gravados no banco são iguais quando têm o mesmo id. */
+    @Override
+    public boolean equals(Object o) {
+        if (this == o) {
+            return true;
+        }
+        if (o == null || getClass() != o.getClass() || id == 0) {
+            return false;
+        }
+        return id == ((Agendamento) o).id;
+    }
+
+    @Override
+    public int hashCode() {
+        return id == 0 ? System.identityHashCode(this) : Integer.hashCode(id);
     }
 }

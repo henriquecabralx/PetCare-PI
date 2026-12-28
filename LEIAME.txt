@@ -1,28 +1,46 @@
-PetCare - Projeto Integrador, Etapa 3 (interfaces e funcionalidades sem banco de dados)
+PetCare - Projeto Integrador, Etapa 4 (banco de dados MySQL + JDBC)
 
-COMO ABRIR NO NETBEANS
-  Arquivo > Abrir projeto > selecione a pasta PetCare > botao direito > Executar (F6).
-  Classe principal: petcare.Main.  Requer JDK 17 ou superior.
-  (Se o NetBeans nao reconhecer o projeto: crie um projeto novo "Java with Ant > Java Application",
-   desmarque "Create Main Class" e copie a pasta src deste projeto para dentro dele.)
+PASSO 1 - CRIAR O BANCO (MySQL Workbench)
+  1. Conecte-se ao seu servidor MySQL (File > New Query Tab, ou abra a conexao local).
+  2. File > Open SQL Script... > sql/01_estrutura.sql > botao do raio (Execute).
+  3. File > Open SQL Script... > sql/02_dados_iniciais.sql > botao do raio (Execute).
+  Pronto: o banco "petcare" fica com 4 tabelas e dados de teste (clientes, pets, servicos e agendamentos
+  com datas calculadas a partir do dia da execucao). Os scripts podem ser reexecutados para reiniciar o banco.
+  Diagrama do banco: docs/diagrama_er.png (no Workbench: Database > Reverse Engineer gera o EER).
 
-COMO EXECUTAR SEM NETBEANS
-  Linux/Mac: ./compilar_e_executar.sh        Windows: compilar_e_executar.bat
+PASSO 2 - CONFIGURAR A CONEXAO
+  Copie petcare.properties.exemplo para petcare.properties (mesma pasta) e edite com o usuario e a senha do seu MySQL.
 
-O QUE ESTA PRONTO
-  - Janela principal com menu lateral, barra de menus e barra de status (projeto de interfaces da Etapa 2).
-  - Agenda do dia (RF05): navegar entre dias, resumo, concluir/cancelar atendimentos (RF06), detalhes.
-  - Novo agendamento (RF04) com validacao de horario ocupado (RN03) e data passada (RN06).
-  - Clientes e Pets (RF01, RF02, RF07): busca, cadastro, edicao, exclusao, mascaras de CPF e telefone, CPF valido e unico (RN02).
-  - Catalogo de Servicos (RF03) e Relatorio de Faturamento por periodo com exportacao CSV (RF08).
-  - Atalhos: Alt+A/C/S/R (telas), Ctrl+N (novo), F1 (ajuda), Esc (fecha dialogo), Ctrl+Q (sair).
+PASSO 3 - ABRIR E EXECUTAR NO NETBEANS
+  1. Arquivo > Abrir projeto > selecione a pasta PetCare.
+  2. Clique com o botao direito em "Bibliotecas" (Libraries) > Adicionar biblioteca > "MySQL JDBC Driver" > Adicionar.
+     (Alternativa: Adicionar JAR/pasta e escolher o arquivo mysql-connector-j-x.y.z.jar.)
+  3. Executar (F6). Classe principal: petcare.Main. Requer JDK 17 ou superior.
+  Se o NetBeans nao reconhecer o projeto: crie um projeto "Java with Ant > Java Application" sem classe principal,
+  copie a pasta src para dentro dele, adicione o driver e copie petcare.properties para a pasta do projeto.
 
-OBSERVACAO
-  Os dados ficam em memoria (classe petcare.service.Sistema) e sao recriados a cada execucao com exemplos.
-  A gravacao no MySQL (script em sql/petcare.sql) sera feita na proxima etapa.
+EXECUTAR SEM NETBEANS
+  Copie mysql-connector-j-*.jar para a pasta lib/ e execute ./compilar_e_executar.sh (Linux/Mac) ou compilar_e_executar.bat (Windows).
 
-ESTRUTURA
-  petcare.model    Cliente, Pet, Servico, Agendamento, StatusAgendamento, RegraDeNegocioException
-  petcare.service  Sistema (cadastros e regras), Agenda (agendamentos), Validacao
-  petcare.ui       Telas (Painel*), dialogos (Dialogo*), componentes (Botao, CampoTexto, Tabela, Mascara, Tema...)
-  petcare.Main     ponto de entrada
+SE APARECER UMA MENSAGEM DE ERRO AO ABRIR
+  "Nao foi possivel conectar"   -> o MySQL nao esta rodando, ou endereco/porta errados em petcare.properties.
+  "recusou o usuario ou a senha" -> corrija db.usuario / db.senha em petcare.properties.
+  "banco petcare nao existe"     -> execute os scripts do Passo 1.
+  "driver JDBC nao encontrado"   -> adicione a biblioteca do Passo 3.
+
+ESTRUTURA DO PROJETO
+  sql/01_estrutura.sql, sql/02_dados_iniciais.sql   banco de dados (tabelas, restricoes, dados de teste)
+  src/petcare/dao       acesso ao MySQL com JDBC (Conexao, ClienteDAO, PetDAO, ServicoDAO, AgendamentoDAO)
+  src/petcare/service   regras de negocio (Sistema, Agenda, Validacao)
+  src/petcare/model     classes do dominio (Cliente, Pet, Servico, Agendamento)
+  src/petcare/ui        telas, dialogos e componentes visuais (Swing)
+  petcare.properties    dados de acesso ao banco
+  docs/diagrama_er.png  modelo entidade-relacionamento
+
+FUNCIONALIDADES (RF01 a RF08)
+  Agenda do dia, novo agendamento, concluir/cancelar atendimentos, clientes e pets, catalogo de servicos e
+  relatorio de faturamento por periodo com exportacao CSV. Atalhos: Alt+A/C/S/R, Ctrl+N, F1, Esc, Ctrl+Q.
+
+REGRAS DE NEGOCIO NO BANCO
+  CPF unico, nome de servico unico, preco/duracao > 0, impedir exclusao de pet/servico/cliente com atendimentos
+  e indice unico que impede dois atendimentos AGENDADOS no mesmo horario.

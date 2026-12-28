@@ -36,7 +36,6 @@ public class JanelaPrincipal extends JFrame {
     private static final String SERVICOS = "servicos";
     private static final String RELATORIOS = "relatorios";
 
-    private final Sistema sistema;
     private final CardLayout cartas = new CardLayout();
     private final JPanel conteudo = new JPanel(cartas);
     private final JLabel lblTitulo = new JLabel();
@@ -46,7 +45,6 @@ public class JanelaPrincipal extends JFrame {
 
     public JanelaPrincipal(Sistema sistema) {
         super("PetCare – Gestão para Pet Shop");
-        this.sistema = sistema;
         setDefaultCloseOperation(WindowConstants.DO_NOTHING_ON_CLOSE);
         addWindowListener(new java.awt.event.WindowAdapter() {
             @Override public void windowClosing(java.awt.event.WindowEvent e) { sair(); }
@@ -113,7 +111,7 @@ public class JanelaPrincipal extends JFrame {
         atalhos.addActionListener(e -> mostrarAtalhos());
         JMenuItem sobre = new JMenuItem("Sobre o PetCare");
         sobre.addActionListener(e -> Dialogos.info(this, "Sobre o PetCare",
-                "PetCare – Gestão para Pet Shop\nProjeto Integrador – Etapa 3\n\nNesta versão os dados ficam em memória e são\nperdidos ao fechar o programa. A ligação com o\nbanco MySQL será feita na próxima etapa."));
+                "PetCare – Gestão para Pet Shop\nProjeto Integrador – Etapa 4\n\nAplicação desktop em Java (Swing) com\nbanco de dados MySQL acessado via JDBC."));
         ajuda.add(atalhos);
         ajuda.add(sobre);
 
@@ -179,7 +177,7 @@ public class JanelaPrincipal extends JFrame {
         barra.setBorder(BorderFactory.createCompoundBorder(
                 BorderFactory.createMatteBorder(1, 0, 0, 0, Tema.GRADE), BorderFactory.createEmptyBorder(5, 14, 5, 14)));
         JLabel esq = Ui.auxiliar("F1 Ajuda   |   Ctrl+N Novo   |   Tab/Shift+Tab navega   |   Esc fecha");
-        JLabel dir = Ui.auxiliar("Dados simulados em memória (sem banco de dados) ●");
+        JLabel dir = Ui.auxiliar("Banco de dados: conectado ●");
         barra.add(esq, BorderLayout.WEST);
         barra.add(dir, BorderLayout.EAST);
         return barra;
@@ -224,8 +222,7 @@ public class JanelaPrincipal extends JFrame {
     }
 
     private void sair() {
-        if (Dialogos.confirmar(this, "Sair do PetCare",
-                "Sair do PetCare? Nesta versão os dados ficam só na memória e serão perdidos.", "Sair", "Voltar")) {
+        if (Dialogos.confirmar(this, "Sair do PetCare", "Sair do PetCare?", "Sair", "Voltar")) {
             dispose();
             System.exit(0);
         }

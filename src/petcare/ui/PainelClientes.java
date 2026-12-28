@@ -224,7 +224,9 @@ public class PainelClientes extends JPanel implements Tela {
             tabClientes.adicionarLinha(c.getNome(), c.getCpf());
         }
         if (atual != null) {
-            tabClientes.selecionarLinha(listados.indexOf(atual));
+            int i = listados.indexOf(atual);
+            tabClientes.selecionarLinha(i);
+            atual = i >= 0 ? listados.get(i) : atual;
         }
         carregando = false;
     }

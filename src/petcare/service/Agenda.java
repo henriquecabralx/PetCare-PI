@@ -3,10 +3,8 @@ package petcare.service;
 import java.time.LocalDate;
 import java.time.LocalDateTime;
 import java.time.temporal.ChronoUnit;
-import java.util.ArrayList;
-import java.util.Collections;
-import java.util.Comparator;
 import java.util.List;
+import petcare.dao.AgendamentoDAO;
 import petcare.model.Agendamento;
 import petcare.model.Pet;
 import petcare.model.RegraDeNegocioException;
@@ -14,13 +12,15 @@ import petcare.model.Servico;
 import petcare.model.StatusAgendamento;
 
 /**
- * Controla os agendamentos e aplica as regras de negócio (RN03, RN06).
- * Nesta etapa os dados ficam em memória; na próxima serão gravados no MySQL.
+ * Regras dos agendamentos (RN03, RN04, RN05, RN06). Os dados ficam no MySQL, via AgendamentoDAO.
  */
 public class Agenda {
 
-    private final List<Agendamento> agendamentos = new ArrayList<>();
-    private int proximoId = 1;
+    private final AgendamentoDAO dao;
+
+    public Agenda(AgendamentoDAO dao) {
+        this.dao = dao;
+    }
 
     /**
      * RF04: cria um agendamento validando as regras de negócio.
@@ -39,83 +39,55 @@ public class Agenda {
         if (dataHora.isBefore(LocalDateTime.now().truncatedTo(ChronoUnit.MINUTES))) {
             throw new RegraDeNegocioException("Não é possível agendar em data ou hora que já passaram. Escolha um horário futuro.", "hora");
         }
-        for (Agendamento a : agendamentos) {
-            if (a.getStatus() == StatusAgendamento.AGENDADO && a.getDataHora().equals(dataHora)) {
-                throw new RegraDeNegocioException("Já existe um agendamento ativo neste horário. Escolha outra hora.", "hora");
-            }
+        if (dao.existeAtivoNoHorario(dataHora)) {
+            throw new RegraDeNegocioException("Já existe um agendamento ativo neste horário. Escolha outra hora.", "hora");
         }
-        return registrar(pet, servico, dataHora);
-    }
-
-    /** Registra um atendimento sem validar a data; usado apenas para carregar o histórico de exemplo. */
-    public Agendamento registrarHistorico(Pet pet, Servico servico, LocalDateTime dataHora) {
-        return registrar(pet, servico, dataHora);
-    }
-
-    private Agendamento registrar(Pet pet, Servico servico, LocalDateTime dataHora) {
-        Agendamento novo = new Agendamento(proximoId++, pet, servico, dataHora);
-        agendamentos.add(novo);
+        Agendamento novo = new Agendamento(0, pet, servico, dataHora); // RN05: o preço atual fica registrado
+        dao.inserir(novo);
         return novo;
+    }
+
+    /** RF06: conclui um atendimento agendado (RN04). */
+    public void concluir(Agendamento a) {
+        alterarSituacao(a, StatusAgendamento.CONCLUIDO);
+    }
+
+    /** RF06: cancela um atendimento agendado (RN04). */
+    public void cancelar(Agendamento a) {
+        alterarSituacao(a, StatusAgendamento.CANCELADO);
+    }
+
+    private void alterarSituacao(Agendamento a, StatusAgendamento nova) {
+        if (a.getStatus() != StatusAgendamento.AGENDADO) {
+            throw new RegraDeNegocioException("Só é possível alterar atendimentos com situação \"Agendado\" (RN04).");
+        }
+        // grava primeiro; se outro usuário já alterou este atendimento, o banco não atualiza nenhuma linha
+        if (!dao.atualizarStatus(a.getId(), nova)) {
+            throw new RegraDeNegocioException("Este atendimento já foi alterado por outro usuário. Atualize a tela para ver a situação atual.");
+        }
+        if (nova == StatusAgendamento.CONCLUIDO) {
+            a.concluir();
+        } else {
+            a.cancelar();
+        }
     }
 
     /** RF05: lista a agenda de um dia, em ordem de horário. */
     public List<Agendamento> listarPorDia(LocalDate dia) {
-        List<Agendamento> resultado = new ArrayList<>();
-        for (Agendamento a : agendamentos) {
-            if (a.getDataHora().toLocalDate().equals(dia)) {
-                resultado.add(a);
-            }
-        }
-        resultado.sort(Comparator.comparing(Agendamento::getDataHora));
-        return resultado;
+        return dao.listarPorDia(dia);
     }
 
     /** RF08: atendimentos concluídos entre duas datas (inclusive), em ordem cronológica. */
     public List<Agendamento> concluidosNoPeriodo(LocalDate inicio, LocalDate fim) {
-        List<Agendamento> resultado = new ArrayList<>();
-        for (Agendamento a : agendamentos) {
-            LocalDate d = a.getDataHora().toLocalDate();
-            if (a.getStatus() == StatusAgendamento.CONCLUIDO && !d.isBefore(inicio) && !d.isAfter(fim)) {
-                resultado.add(a);
-            }
-        }
-        resultado.sort(Comparator.comparing(Agendamento::getDataHora));
-        return resultado;
+        return dao.concluidosNoPeriodo(inicio, fim);
     }
 
-    /** Soma dos valores dos atendimentos concluídos entre duas datas (inclusive). */
+    /** RF08: soma dos valores dos atendimentos concluídos entre duas datas (inclusive). */
     public double faturamento(LocalDate inicio, LocalDate fim) {
         double total = 0;
         for (Agendamento a : concluidosNoPeriodo(inicio, fim)) {
             total += a.getValorCobrado();
         }
         return total;
-    }
-
-    /** Soma dos valores dos atendimentos concluídos (todas as datas). */
-    public double calcularFaturamento() {
-        return faturamento(LocalDate.MIN, LocalDate.MAX);
-    }
-
-    public boolean possuiAgendamentos(Pet pet) {
-        for (Agendamento a : agendamentos) {
-            if (a.getPet() == pet) {
-                return true;
-            }
-        }
-        return false;
-    }
-
-    public boolean possuiAgendamentos(Servico servico) {
-        for (Agendamento a : agendamentos) {
-            if (a.getServico() == servico) {
-                return true;
-            }
-        }
-        return false;
-    }
-
-    public List<Agendamento> getAgendamentos() {
-        return Collections.unmodifiableList(agendamentos);
     }
 }

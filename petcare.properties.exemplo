@@ -1,0 +1,7 @@
+# Modelo de configuração do acesso ao MySQL do PetCare.
+# Copie este arquivo para "petcare.properties" (mesma pasta) e coloque o usuário e a senha do seu MySQL.
+# O petcare.properties NÃO vai para o GitHub (está no .gitignore) para não expor a senha.
+
+db.url=jdbc:mysql://localhost:3306/petcare?useSSL=false&allowPublicKeyRetrieval=true&useUnicode=true&characterEncoding=UTF-8
+db.usuario=root
+db.senha=
