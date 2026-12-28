@@ -1,0 +1,20 @@
+# NetBeans / Ant
+build/
+dist/
+nbproject/private/
+
+# Compilação feita pelos scripts compilar_e_executar
+out/
+fontes.txt
+*.class
+
+# Configuração local do banco (contém a senha do seu MySQL): NÃO envie para o GitHub.
+# Use petcare.properties.exemplo como modelo.
+petcare.properties
+
+# Arquivos do sistema e de editores
+.DS_Store
+Thumbs.db
+*.log
+.idea/
+.vscode/
