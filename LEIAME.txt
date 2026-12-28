@@ -1,0 +1,28 @@
+PetCare - Projeto Integrador, Etapa 3 (interfaces e funcionalidades sem banco de dados)
+
+COMO ABRIR NO NETBEANS
+  Arquivo > Abrir projeto > selecione a pasta PetCare > botao direito > Executar (F6).
+  Classe principal: petcare.Main.  Requer JDK 17 ou superior.
+  (Se o NetBeans nao reconhecer o projeto: crie um projeto novo "Java with Ant > Java Application",
+   desmarque "Create Main Class" e copie a pasta src deste projeto para dentro dele.)
+
+COMO EXECUTAR SEM NETBEANS
+  Linux/Mac: ./compilar_e_executar.sh        Windows: compilar_e_executar.bat
+
+O QUE ESTA PRONTO
+  - Janela principal com menu lateral, barra de menus e barra de status (projeto de interfaces da Etapa 2).
+  - Agenda do dia (RF05): navegar entre dias, resumo, concluir/cancelar atendimentos (RF06), detalhes.
+  - Novo agendamento (RF04) com validacao de horario ocupado (RN03) e data passada (RN06).
+  - Clientes e Pets (RF01, RF02, RF07): busca, cadastro, edicao, exclusao, mascaras de CPF e telefone, CPF valido e unico (RN02).
+  - Catalogo de Servicos (RF03) e Relatorio de Faturamento por periodo com exportacao CSV (RF08).
+  - Atalhos: Alt+A/C/S/R (telas), Ctrl+N (novo), F1 (ajuda), Esc (fecha dialogo), Ctrl+Q (sair).
+
+OBSERVACAO
+  Os dados ficam em memoria (classe petcare.service.Sistema) e sao recriados a cada execucao com exemplos.
+  A gravacao no MySQL (script em sql/petcare.sql) sera feita na proxima etapa.
+
+ESTRUTURA
+  petcare.model    Cliente, Pet, Servico, Agendamento, StatusAgendamento, RegraDeNegocioException
+  petcare.service  Sistema (cadastros e regras), Agenda (agendamentos), Validacao
+  petcare.ui       Telas (Painel*), dialogos (Dialogo*), componentes (Botao, CampoTexto, Tabela, Mascara, Tema...)
+  petcare.Main     ponto de entrada

@@ -40,13 +40,14 @@ public class Agendamento {
 
     private void exigirAgendado() {
         if (status != StatusAgendamento.AGENDADO) {
-            throw new IllegalStateException("Só é possível alterar agendamentos com status AGENDADO (RN04).");
+            throw new RegraDeNegocioException("Só é possível alterar atendimentos com situação \"Agendado\" (RN04).");
         }
     }
 
     public int getId() { return id; }
     public void setId(int id) { this.id = id; }
     public Pet getPet() { return pet; }
+    public Cliente getTutor() { return pet.getDono(); }
     public Servico getServico() { return servico; }
     public LocalDateTime getDataHora() { return dataHora; }
     public double getValorCobrado() { return valorCobrado; }

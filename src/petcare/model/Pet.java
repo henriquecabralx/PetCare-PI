@@ -27,13 +27,16 @@ public class Pet {
     public String getNome() { return nome; }
     public void setNome(String nome) { this.nome = nome; }
     public String getEspecie() { return especie; }
+    public void setEspecie(String especie) { this.especie = especie; }
     public String getRaca() { return raca; }
+    public void setRaca(String raca) { this.raca = raca; }
     public LocalDate getDataNascimento() { return dataNascimento; }
+    public void setDataNascimento(LocalDate dataNascimento) { this.dataNascimento = dataNascimento; }
     public Cliente getDono() { return dono; }
     public void setDono(Cliente dono) { this.dono = dono; }
 
     @Override
     public String toString() {
-        return nome + " (" + especie + ", " + raca + ")";
+        return nome + " (" + especie + (raca == null || raca.isBlank() ? "" : ", " + raca) + ")";
     }
 }
