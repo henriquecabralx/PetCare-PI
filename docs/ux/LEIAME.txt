@@ -1,0 +1,13 @@
+PetCare - Projeto Integrador, Etapa 2 (Projeto de usabilidade e interfaces)
+
+Conteudo da pasta:
+  01_wireframes/            5 telas em tons de cinza (PNG para ver, SVG para editar)
+  02_prototipos_visuais/    5 telas coloridas com a paleta final (PNG e SVG)
+  03_guia_de_estilo/        paleta de cores, tabela de contraste WCAG, tipografia e componentes
+  04_mapa_de_navegacao.png  mapa de navegacao e fluxo principal (fonte .dot incluida)
+  Projeto_de_Usabilidade.*  documento com UX, UI e acessibilidade (colocar aqui o PDF/Word exportado)
+
+Telas: 01 Agenda | 02 Clientes e Pets | 03 Servicos | 04 Novo agendamento (dialogo) | 05 Relatorio de faturamento
+
+Para abrir no Figma: arraste os arquivos .svg para dentro de um arquivo do Figma.
+Cada elemento vira vetor editavel; depois organize em frames de 1280 x 800.
