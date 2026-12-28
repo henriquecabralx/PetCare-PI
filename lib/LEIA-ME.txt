@@ -1,0 +1,7 @@
+Pasta opcional para o driver JDBC do MySQL (mysql-connector-j-x.y.z.jar).
+
+No NetBeans o jeito mais simples é: clique com o botão direito em "Bibliotecas" (Libraries) do projeto >
+Adicionar biblioteca > "MySQL JDBC Driver". Nesse caso esta pasta não é necessária.
+
+Para executar pelos scripts compilar_e_executar.sh / .bat, copie o arquivo mysql-connector-j-*.jar para esta pasta.
+O driver pode ser baixado em https://dev.mysql.com/downloads/connector/j/ (opção "Platform Independent").
