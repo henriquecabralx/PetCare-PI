@@ -39,4 +39,21 @@ public class Pet {
     public String toString() {
         return nome + " (" + especie + (raca == null || raca.isBlank() ? "" : ", " + raca) + ")";
     }
+
+    /** Dois objetos já gravados no banco são iguais quando têm o mesmo id. */
+    @Override
+    public boolean equals(Object o) {
+        if (this == o) {
+            return true;
+        }
+        if (o == null || getClass() != o.getClass() || id == 0) {
+            return false;
+        }
+        return id == ((Pet) o).id;
+    }
+
+    @Override
+    public int hashCode() {
+        return id == 0 ? System.identityHashCode(this) : Integer.hashCode(id);
+    }
 }
